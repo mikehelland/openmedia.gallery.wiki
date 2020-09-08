@@ -12,5 +12,5 @@ OMG is a file sharing social network with an emphasis on composability.
 
 Guides:
 
-* [Install the server]
-* [Install an app]
+* [Install the server](InstallServer)
+* [Install an app](InstallApp)
